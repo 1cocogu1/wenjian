@@ -1,0 +1,56 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- 模型与权重 ----
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.engine
+*.h5
+*.ckpt
+runs/
+wandb/
+
+# ---- 数据(大数据集建议用 Git LFS 或单独存储) ----
+data/raw/*
+data/annotated/*
+!data/raw/.gitkeep
+!data/annotated/.gitkeep
+*.zip
+*.tar.gz
+
+# ---- 环境与密钥 ----
+.env
+*.key
+*.pem
+secrets.*
+config.local.*
+
+# ---- 日志与临时 ----
+*.log
+logs/
+tmp/
+.cache/
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.swp
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
